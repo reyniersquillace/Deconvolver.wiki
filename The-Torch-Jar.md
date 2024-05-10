@@ -1,0 +1,1 @@
+The Torch Jar contains my .pt files for the single-peak regression models that I managed to run before the deadline. The architecture is there for the ones I didn't run, though.
