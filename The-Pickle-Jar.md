@@ -1,0 +1,1 @@
+The Pickle Jar contains my `.pkl` files, as well as the plots of cumulative training loss for the models that were trained after I added that functionality. 
