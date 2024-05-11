@@ -8,6 +8,6 @@ I've tested this program a lot in a lot of different ways. First, I performed th
 
 The two cleaner profiles have far fewer peaks flagged, indicating PeakMLP has been successfully trained to identify peaks, although it has not been trained to distinguish between real peaks and noise.
 
-I then tested both PeakMLP and GammasMLP using the auto-generated test function in `Call.py`. The outputs are in the `tests` directory. By far and away, GammasMLP is the best-performing of all the neural networks I wrote for this project. 
+I then tested both <a href="https://github.com/reyniersquillace/Deconvolver/blob/master/tests/MultiPeakTest.out">PeakMLP</a> and <a href="https://github.com/reyniersquillace/Deconvolver/blob/master/tests/GammaTest.out">GammasMLP</a> using the auto-generated test function in `Call.py`. The outputs are in the `tests` directory. By far and away, GammasMLP is the best-performing of all the neural networks I wrote for this project. 
 
-I also tested my PeakLNN functions using the auto-generated testing function. The outputs are also in `tests`.
+I also tested my PeakLNN functions using the auto-generated testing function. The <a href="https://github.com/reyniersquillace/Deconvolver/blob/master/tests/SinglePeakTest.out">outputs</a> are also in `tests`.
