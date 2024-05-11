@@ -1,0 +1,10 @@
+I've tested this program a lot in a lot of different ways. First, I performed three tests using the real pulse profiles in `tests`. The results for the call to `PeakMLP.py` were:
+
+`test1.npy` : PeakMLP predicted peaks at [331 512 522 647 678]
+`test2.npy` : PeakMLP predicted peaks at [426 431 433 437 440 464 470 476 481 482 486 528 551 562], probably because this profile is very noisy
+`test3.npy` : PeakMLP predicted peaks at [427 453 461 569 571 581]
+The two cleaner profiles have far fewer peaks flagged, indicating PeakMLP has been successfully trained to identify peaks, although it has not been trained to distinguish between real peaks and noise.
+
+I then tested both PeakMLP and GammasMLP using the auto-generated test function in `Call.py`. The outputs are in the `tests` directory. By far and away, GammasMLP is the best-performing of all the neural networks I wrote for this project. 
+
+I also tested my PeakLNN functions using the auto-generated testing function. The outputs are also in `tests`.
